@@ -1,5 +1,3 @@
-Welcome to the Stock-Price-Prediction wiki!
-
 **Introduction**
 
 Microsoft Corporation (MSFT) is one of the largest technology companies in the world, with a market capitalization of over $2 trillion. As a leading provider of software, hardware, and cloud services, Microsoft's performance is closely watched by investors, analysts, and market participants.
